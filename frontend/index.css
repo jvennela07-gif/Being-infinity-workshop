@@ -26,3 +26,21 @@ h1{
 .card button:hover{
     background: burlywood;
 }
+.navbar{
+    border:2px solid black;
+    padding:20px;
+    text-align: center;
+    background-color: burlywood;
+}
+.navbar a{
+
+   padding:15px;
+   text-decoration: none;
+   color:black
+}
+.navbar a:hover{
+    background-color: rgb(218, 153, 69);
+}
+body{
+    margin:0px;
+}
