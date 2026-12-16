@@ -8,12 +8,13 @@
 </head>
 <body>
     <div class="card">
-        <img src="john.png" alt="User Image">
-        <h3>John Doe</h3>
-        <p>Male</p>
-        <button>Toggle User</button>
+       <img src="john.png" alt="User Image" id="user-image" class="card-img">
+
+        <h3 id="user-name">John Doe</h3>
+        <p id="user-gender">Male</p>
+        <button onclick="toggleuser()">Toggle User</button>
         <br>
-        <button>Random User</button>
+        <button onclick="randomUser()">Random User</button>
     </div>
     <script src="index.js"></script>
 </body>
